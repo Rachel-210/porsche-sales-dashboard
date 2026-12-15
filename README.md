@@ -2,8 +2,7 @@
 
 Dashboard interativa em HTML para explorar uma base educacional com 100 registros de vendas Porsche.
 
-- 📦 **Repositório:** 
-- 🌐 **Dashboard:** 
+- 🌐 **Dashboard:** https://rachel-210.github.io/porsche-sales-dashboard/
 
 ---
 
